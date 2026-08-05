@@ -1,0 +1,66 @@
+{
+  "sectionTitle": "Alur Perjalanan & Jejak Kisah",
+  "sectionSubtitle": "Mengenang poin-poin perjalanan berharga dan momen baik yang pernah dilalui bersama.",
+  "timeline": [
+    {
+      "id": "1",
+      "date": "15 Juni 2025",
+      "day": "15",
+      "month": "Juni",
+      "year": "2025",
+      "title": "Awal Pertemuan",
+      "subtitle": "Pertama Kali Berkenalan",
+      "description": "Moment pertama kali berkenalan di moonochie, saat itu kalian sedang bermain roblox dan mengajak aku dan temenku yaitu bang dion untuk bermain the mimic.",
+      "tag": "Awal Cerita",
+      "icon": "sparkles"
+    },
+    {
+      "id": "2",
+      "date": "20 Juni 2025",
+      "day": "20",
+      "month": "Juni",
+      "year": "2025",
+      "title": "Momen-Momen Indah Bersama",
+      "subtitle": "Tawa, Cerita & Kebersamaan",
+      "description": "Banyak hari yang diwarnai dengan tawa tulus, perjalanan seru, dan obrolan hangat yang selalu berkesan.",
+      "tag": "Kebersamaan",
+      "icon": "heart"
+    },
+    {
+      "id": "3",
+      "date": "20 Juli 2025",
+      "day": "20",
+      "month": "Juli",
+      "year": "2025",
+      "title": "Confession",
+      "subtitle": "Menyatakan cinta di banyaknya orang",
+      "description": "Tau ga sih kamu saat itu ?, disitu aku rela untuk mengorbankan harga diri ku demi kamu , dan aku juga beneran suka sama kamu tauu.",
+      "tag": "Moment Berharga",
+      "icon": "award"
+    },
+    {
+      "id": "4",
+      "date": "09 Agustus 2025",
+      "day": "9",
+      "month": "Agustus",
+      "year": "2025",
+      "title": "Membuka Lembaran Baru",
+      "subtitle": "Berjalan dengan Arah Masing-Masing",
+      "description": "Yah sekarang aku tau kita memang berbeda keyakinan dan beda agama, jadinya kita memutuskan untuk berbeda jalan, jadi semoga kamu bahagia selalu yaa bersama orang lain.",
+      "tag": "Bab Baru",
+      "icon": "compass"
+    },
+    {
+      "id": "5",
+      "date": "11 Februari 2026",
+      "day": "11",
+      "month": "Februari",
+      "year": "2026",
+      "title": "Hari Ulang Tahun Si Cantik 🌸",
+      "subtitle": "HBD CHELE",
+      "description": "Di hari istimewa ini, semoga Chele selalu diberkahi kebahagiaan sejati, kesehatan, dan keberhasilan dalam setiap impiannya.",
+      "tag": "Hari Ini 🌸",
+      "icon": "gift"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "sectionTitle": "Galeri Kenangan Indah",
+  "sectionSubtitle": "Kisah berantai yang terukir manis dari gambar 1 hingga 9.",
+  "items": [
+    {
+      "id": "1",
+      "title": "1. Awal Pertemuan",
+      "subtitle": "Semua bermula dari sapaan sederhana di antara riuhnya tawa game...",
+      "src": "/images/1.png",
+      "colSpan": "md:col-span-2 md:row-span-2",
+      "heightClass": "min-h-[350px] md:min-h-[440px]"
+    },
+    {
+      "id": "2",
+      "title": "2. Percakapan Hangat",
+      "subtitle": "...yang perlahan berubah menjadi obrolan manis setiap malamnya.",
+      "src": "/images/2.png",
+      "heightClass": "min-h-[210px]"
+    },
+    {
+      "id": "3",
+      "title": "3. Senyuman Pertama",
+      "subtitle": "Setiap canda dan tawa mulai mengukir kehangatan tersendiri...",
+      "src": "/images/3.png",
+      "heightClass": "min-h-[210px]"
+    },
+    {
+      "id": "4",
+      "title": "4. Keberanian Hati",
+      "subtitle": "...hingga keberanian itu datang untuk mengutarakan rasa tulus.",
+      "src": "/images/4.png",
+      "heightClass": "min-h-[230px]"
+    },
+    {
+      "id": "5",
+      "title": "5. Hari-Hari Indah",
+      "subtitle": "Kita pernah melewati hari-hari penuh warna yang teramat berharga...",
+      "src": "/images/5.png",
+      "heightClass": "min-h-[230px]"
+    },
+    {
+      "id": "6",
+      "title": "6. Proses & Pembelajaran",
+      "subtitle": "...saling mengenal, memahami, dan belajar tentang arti kedewasaan.",
+      "src": "/images/6.png",
+      "heightClass": "min-h-[230px]"
+    },
+    {
+      "id": "7",
+      "title": "7. Realita & Pilihan",
+      "subtitle": "Namun kenyataan menuntun kita pada jalan hidup yang berbeda...",
+      "src": "/images/7.png",
+      "heightClass": "min-h-[230px]"
+    },
+    {
+      "id": "8",
+      "title": "8. Rasa Hormat & Syukur",
+      "subtitle": "...meski berbeda arah, setiap detik kenangan itu tetap kupandang dengan senyuman.",
+      "src": "/images/8.png",
+      "heightClass": "min-h-[230px]"
+    },
+    {
+      "id": "9",
+      "title": "9. Doa Abadi Untuk Chele",
+      "subtitle": "Selamat ulang tahun Chele, semoga bahagiamu selalu abadi selamanya. ✨",
+      "src": "/images/9.png",
+      "colSpan": "md:col-span-2",
+      "heightClass": "min-h-[260px]"
+    }
+  ]
+}
